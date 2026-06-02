@@ -1,0 +1,34 @@
+{
+  "name": "Subasini Mistry — CS Engineer",
+  "short_name": "SM Portfolio",
+  "description": "Portfolio of Subasini Mistry, Computer Science Engineer from Odisha, India.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f1a",
+  "theme_color": "#6366f1",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["portfolio", "developer"],
+  "lang": "en",
+  "screenshots": [
+    {
+      "src": "./profile.jpg",
+      "type": "image/jpeg",
+      "sizes": "320x568",
+      "form_factor": "narrow"
+    }
+  ]
+}
